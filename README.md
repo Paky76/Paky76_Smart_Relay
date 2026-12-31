@@ -7,7 +7,7 @@ Centralina modulare a quattro canali, progettata per il controllo locale di disp
 
 *Render del contenitore reale da STL Rev. 1.2, riutilizzato per la Rev. 1.3. Ingombro nominale 164 × 90 × 37,8 mm senza ponti inferiori, piedini e viti. Hardware e montaggio da collaudare.*
 
-**[Kit di sviluppo](development/README.md)** · **[Distinta materiali](development/MATERIALI.md)** · **[Gerber XIAO](variants/xiao-s3-plus/manufacturing/Paky76_Smart_Relay_XIAO_Rev1.3_Gerber.zip)** · **[Firmware](software/firmware/Paky76SmartRelay/)** · **[STL](enclosure/STL/)** · **[Collaudo](development/COLLAUDO.md)**
+**[Sito ufficiale](https://paky76.github.io/Paky76_Smart_Relay/)** · **[Kit di sviluppo](development/README.md)** · **[Distinta materiali](development/MATERIALI.md)** · **[Gerber XIAO](variants/xiao-s3-plus/manufacturing/Paky76_Smart_Relay_XIAO_Rev1.3_Gerber.zip)** · **[Firmware](software/firmware/Paky76SmartRelay/)** · **[STL](enclosure/STL/)** · **[Collaudo](development/COLLAUDO.md)**
 
 > **PROTOTIPO 5 V DC / SELV.** Utilizzare esclusivamente un alimentatore esterno isolato, regolato e certificato. Non cablare né collegare alla rete 230 V. Non è un dispositivo certificato, non è un prodotto pronto per installazione o produzione in serie.
 
