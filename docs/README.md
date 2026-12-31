@@ -1,0 +1,11 @@
+# Documentazione — scelta revisione
+
+## Corrente: Rev 1.3 – XIAO ESP32-S3 Plus
+- [Render PCB_3D.png](PCB_3D.png) (carrier XIAO S3+)
+- [Manuale, schema, report e Gerber Rev 1.3](../variants/xiao-s3-plus/)
+
+## Storico: Rev 1.1 – ESP32-C3 SuperMini
+- [Render storico C3](PCB_3D_C3_Rev1.1.png)
+- [Manuale Rev 1.1](Hardware_Rev1.1.md)
+- Schema.pdf, report ERC/DRC e altri file in questa cartella si riferiscono alla Rev 1.1 C3.
+- Non usare i file di produzione C3 per XIAO.

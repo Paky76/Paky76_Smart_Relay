@@ -31,7 +31,7 @@ ordinare in serie prima di verifica meccanica, assemblaggio e collaudo.
   NumPy e librerie standard nella configurazione Linux usata).
 - hardware/BOM.csv, netmap.csv, schematic.net: riferimenti e netlist.
 - hardware/BOM_assemblaggio.csv: distinta per selezione componenti, non BOM PCBA approvata.
-- docs/Schema.pdf, PCB_3D.png: schema e render della scheda nuda.
+- docs/Schema.pdf, PCB_3D_C3_Rev1.1.png: schema e render della scheda nuda.
 - docs/ERC.txt, DRC.txt, Drill_report.txt: report effettivi KiCad.
 - docs/Placement_reference.csv: posizioni di riferimento, non CPL PCBA validato.
 - docs/Paky76_Smart_Relay.xml: IPC-2581 per consultazione.

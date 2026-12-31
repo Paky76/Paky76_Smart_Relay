@@ -10,7 +10,7 @@ Centralina IoT a quattro canali per JARVIS / HOLO LAB, con controllo locale Wi-F
 
 Per il modulo Seeed XIAO ESP32-S3 Plus utilizzare esclusivamente la [carrier Rev 1.3](variants/xiao-s3-plus/), con schema, PCB, BOM e Gerber separati. La carrier C3 Rev 1.1 è incompatibile elettricamente con lo XIAO. Il firmware comune seleziona la mappa GPIO in base al target di compilazione; gateway e MQTT invariati. Il case Rev 1.2 mantiene le quote della carrier, ma l'accesso USB, l'antenna esterna e l'altezza degli header richiedono prova fisica.
 
-Le cartelle hardware, manufacturing e docs alla radice restano lo storico per **ESP32-C3**. Non ordinare quei Gerber per lo XIAO.
+Le cartelle hardware e manufacturing alla radice e i report originali in docs restano lo storico per **ESP32-C3**; docs/PCB_3D.png mostra invece la nuova Rev 1.3 XIAO. [Indice documentazione](docs/README.md). Non ordinare quei Gerber per lo XIAO.
 
 ## Struttura
 
@@ -54,4 +54,8 @@ Le cartelle hardware, manufacturing e docs alla radice restano lo storico per **
 - **1.2** — Contenitore modulare, dime e integrazione della documentazione.
 - **1.3** — Variante XIAO ESP32-S3 Plus: nuova carrier, firmware dual-target e riuso nominale del contenitore.
 
-![PCB Rev 1.1](docs/PCB_3D.png)
+## PCB XIAO ESP32-S3 Plus Rev 1.3
+
+![PCB XIAO ESP32-S3 Plus Rev 1.3](docs/PCB_3D.png)
+
+[Render storico ESP32-C3 Rev 1.1](docs/PCB_3D_C3_Rev1.1.png).

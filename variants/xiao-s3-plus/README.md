@@ -71,6 +71,12 @@ Nessuna verifica fisica o certificazione. Non ordinare in serie.
 - Seeed datasheet: https://files.seeedstudio.com/wiki/XIAO/Seeed_Studio_XIAO_ESP32-S3_Series_Datasheet-26.11.3.pdf
 - Espressif: https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/schematic-checklist.html
 
+## Render PCB Rev 1.3
+
+![Carrier XIAO ESP32-S3 Plus, PCB nudo](docs/PCB_3D.png)
+
+Render KiCad della PCB nuda, senza modelli 3D del modulo o dei componenti assemblati.
+
 ## File
 - hardware/: progetto KiCad Rev 1.3, BOM e generatore.
 - docs/: schema PDF e report ERC/DRC.
