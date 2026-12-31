@@ -1,0 +1,21 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+"C1","470uF / 10V","CP_Radial_D8.0mm_P2.50mm",60.959999,-69.850000,0.000000,top
+"C2","100nF / 50V","C_Disc_D5.0mm_W2.5mm_P2.50mm",73.660000,-67.310000,0.000000,top
+"F1","PTC 1.1A","Fuse_1812_4532Metric",76.199999,-59.690000,0.000000,top
+"J1","5V DC INPUT","TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",63.500000,-58.419999,0.000000,top
+"J2","C3 LEFT","PinSocket_1x08_P2.54mm_Vertical",60.959999,-78.740000,0.000000,top
+"J3","C3 RIGHT","PinSocket_1x08_P2.54mm_Vertical",76.199999,-78.740000,0.000000,top
+"J4","RELAY CW-022","PinHeader_1x06_P2.54mm_Vertical",111.759999,-68.580000,0.000000,top
+"JP1","ESP POWER","PinHeader_1x02_P2.54mm_Vertical",78.740000,-72.390000,0.000000,top
+"Q1","2N3904","TO-92_Inline_Wide",97.789999,-60.959999,0.000000,top
+"Q2","2N3904","TO-92_Inline_Wide",97.789999,-71.120000,0.000000,top
+"Q3","2N3904","TO-92_Inline_Wide",97.789999,-81.280000,0.000000,top
+"Q4","2N3904","TO-92_Inline_Wide",97.789999,-91.440000,0.000000,top
+"R1","1k","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",83.820000,-59.690000,0.000000,top
+"R2","1k","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",83.820000,-69.850000,0.000000,top
+"R3","1k","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",83.820000,-80.009999,0.000000,top
+"R4","1k","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",83.820000,-90.170000,0.000000,top
+"R5","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",83.820000,-63.500000,0.000000,top
+"R6","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",83.820000,-73.660000,0.000000,top
+"R7","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",83.820000,-83.820000,0.000000,top
+"R8","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",83.820000,-93.980000,0.000000,top

@@ -1,0 +1,14 @@
+# Local credentials/configuration
+.env
+**/config.h
+**/config.json
+**/broker/passwords
+# Build/cache
+**/__pycache__/
+**/.venv/
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+*.lck
+.DS_Store

@@ -1,0 +1,19 @@
+STL VALIDATION / OpenSCAD CGAL and mesh edge incidence
+All models have one closed solid; no boundary or non-manifold edges.
+Dimensions in mm; volume geometric, not slicer material.
+
+bridge.stl | 20.00 x 14.00 x 2.80 mm | 596 triangles | 0.718 cm³ | bad edges 0
+controller_base.stl | 86.00 x 90.00 x 35.00 mm | 4500 triangles | 56.413 cm³ | bad edges 0
+controller_lid.stl | 86.00 x 90.00 x 5.00 mm | 9708 triangles | 20.123 cm³ | bad edges 0
+fit_controller.stl | 66.04 x 50.80 x 1.20 mm | 1008 triangles | 2.120 cm³ | bad edges 0
+fit_relay.stl | 55.00 x 75.00 x 1.20 mm | 1040 triangles | 2.594 cm³ | bad edges 0
+relay_base.stl | 78.00 x 90.00 x 35.00 mm | 3796 triangles | 49.410 cm³ | bad edges 0
+relay_lid.stl | 78.00 x 90.00 x 5.00 mm | 8640 triangles | 17.916 cm³ | bad edges 0
+
+Digital geometry validation only; mechanical fit, tolerances, printer, and thermal behavior not physically tested.
+
+Nominal CAD interference checks (0.01 mm vertical relief):
+controller base / lid: empty intersection
+relay base / lid: empty intersection
+controller base / exact rectangular PCB: empty intersection
+relay base / nominal rectangular PCB: empty intersection

@@ -1,0 +1,9 @@
+user paky_device
+topic write paky76/relay01/state
+topic write paky76/relay01/availability
+topic read paky76/relay01/cmd/+
+
+user paky_gateway
+topic read paky76/relay01/state
+topic read paky76/relay01/availability
+topic write paky76/relay01/cmd/+

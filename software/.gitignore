@@ -1,0 +1,6 @@
+.env
+broker/passwords
+gateway/config.json
+firmware/Paky76SmartRelay/config.h
+.venv/
+__pycache__/
