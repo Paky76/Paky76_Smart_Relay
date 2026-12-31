@@ -1,0 +1,50 @@
+# PAKY76 Smart Relay — Rev 1.2
+
+Centralina IoT a quattro canali per JARVIS / HOLO LAB, con controllo locale Wi-Fi e MQTT, PCB carrier e contenitore modulare stampabile in 3D.
+
+![Contenitore modulare](enclosure/docs/Anteprima_assemblata.jpg)
+
+> **Prototipo esclusivamente a 5 V DC / SELV. Non collegare alla rete 230 V.** Non è un dispositivo certificato. PCB, firmware, meccanica e compatibilità di ogni modulo reale richiedono collaudo fisico.
+
+## Struttura
+
+| Cartella | Contenuto |
+|---|---|
+| [hardware](hardware/) | KiCad Rev 1.1: schema, PCB, progetto, netlist, BOM |
+| [manufacturing](manufacturing/) | Gerber e forature per il PCB nudo, ZIP Gerber |
+| [docs](docs/) | Report ERC/DRC, schema PDF, render PCB, manuale |
+| [software](software/) | Firmware ESP32-C3, gateway Python per JARVIS, Mosquitto, dashboard e test |
+| [enclosure](enclosure/) | Sorgente OpenSCAD Rev 1.2, 7 STL, dime di verifica, manuale |
+
+## Caratteristiche
+
+- ESP32-C3 SuperMini, alimentatore esterno certificato 5 V / 2 A.
+- Carrier 66,04 × 50,80 mm, 2 layer, driver NPN a collettore aperto.
+- Modulo relè CW-022 esterno, quattro ingressi active LOW.
+- MQTT autenticato sulla LAN privata, dashboard e comandi locali JARVIS.
+- Contenitore 164 × 90 × 37,8 mm senza piastrine/piedini/viti, con due comparti stampabili separatamente.
+
+## Come iniziare
+
+1. Leggi il [manuale elettrico](docs/Hardware_Rev1.1.md) e verifica il pinout del tuo SuperMini e modulo relè.
+2. Configura [firmware e gateway](software/README.md) usando i file di configurazione di esempio (non committare credenziali).
+3. Stampa le dime prima delle basi e verifica le misure del modulo relè. Consulta il [manuale del contenitore](enclosure/LEGGIMI.md).
+4. Verifica fisicamente il montaggio e collauda esclusivamente a 5 V DC.
+
+![Disposizione interna illustrativa](enclosure/docs/Anteprima_interna.jpg)
+
+## Stato delle verifiche
+
+- KiCad 10.0.8: ERC 0, DRC 0, connessioni mancanti 0 e parità schema/PCB 0 con le regole configurate. [Report](docs/Validation.txt).
+- Gateway: cinque gruppi di test unitari superati; firmware ESP32 non ancora compilato né collaudato.
+- OpenSCAD: 7 STL chiusi, nessun bordo non manifold, verifiche geometriche nominali senza interferenze. [Report](enclosure/docs/STL_validation.txt).
+- Dimensioni del modulo relè nominali (55 × 75 mm): verificare il proprio esemplare. STL in formato binario compatto, in millimetri.
+- Nessuna verifica su hardware fisico, nessuna approvazione PCBA o certificazione del prodotto.
+
+## Revisioni
+
+- **1.0** — Firmware e gateway di controllo locale.
+- **1.1** — PCB e file di fabbricazione del prototipo.
+- **1.2** — Contenitore modulare, dime e integrazione della documentazione.
+
+![PCB Rev 1.1](docs/PCB_3D.png)
