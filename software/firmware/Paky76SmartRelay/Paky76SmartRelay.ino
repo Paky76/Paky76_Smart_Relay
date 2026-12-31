@@ -5,7 +5,14 @@
 
 // GPIO HIGH drives an external open-collector stage, which pulls IN low.
 // Never connect the 5 V relay input directly to these GPIOs.
-constexpr uint8_t PINS[] = {3, 4, 5, 7};
+// Hardware revisions are not interchangeable. GPIO numbers, not Dx labels.
+#if defined(CONFIG_IDF_TARGET_ESP32S3)
+constexpr uint8_t PINS[] = {1, 2, 4, 5}; // XIAO ESP32-S3 Plus Rev 1.3: D0,D1,D3,D4
+#elif defined(CONFIG_IDF_TARGET_ESP32C3)
+constexpr uint8_t PINS[] = {3, 4, 5, 7}; // SuperMini Rev 1.1/1.2
+#else
+#error "Unsupported target: select XIAO_ESP32S3 or ESP32C3 Dev Module"
+#endif
 WiFiClient tcp;
 PubSubClient mqtt(tcp);
 String base = String("paky76/") + NODE_ID;

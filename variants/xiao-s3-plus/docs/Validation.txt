@@ -1,0 +1,7 @@
+KiCad 10.0.8
+ERC: 0 errors, 0 warnings
+DRC: 0 configured violations
+Unconnected: 0
+Schematic parity: 0
+Expected net map vs exported netlist: 58 pins matched
+Physical hardware and firmware build: NOT VERIFIED

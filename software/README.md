@@ -1,4 +1,7 @@
-# PAKY76 Smart Relay V1.0
+# PAKY76 Smart Relay — software comune C3 / S3
+
+Per XIAO ESP32-S3 Plus seguire il [manuale Rev 1.3](../variants/xiao-s3-plus/README.md) per collegamenti e selezione scheda. Le istruzioni di cablaggio C3 qui sotto sono solo per la variante originale.
+
 Prototipo di nodo IoT locale a quattro canali per JARVIS / HOLO LAB.
 **Solo banco a bassa tensione 5 V DC.** Non collegare 230 V né carichi di rete.
 Il progetto non è un PCB certificato, non contiene Gerber e non è pronto per produzione.
@@ -96,7 +99,7 @@ Per altri nodi aggiornare i nomi e le ACL; non riusare i client ID.
 
 ## C. Firmware
 1. Arduino IDE: installare il core esp32 di Espressif e la libreria PubSubClient.
-2. Selezionare ESP32C3 Dev Module, verificando la variante SuperMini.
+2. Selezionare XIAO_ESP32S3 (o la voce XIAO ESP32S3 del core installato) per XIAO ESP32-S3 Plus Rev 1.3; selezionare ESP32C3 Dev Module per SuperMini Rev 1.1/1.2. Il firmware sceglie i GPIO tramite il target del core. Non usare il profilo S3 con altri pinout.
 3. Copiare firmware/Paky76SmartRelay/config.example.h in config.h nella stessa cartella.
 4. Impostare Wi-Fi, host LAN e password paky_device, mantenere NODE_ID relay01.
 5. Aprire Paky76SmartRelay.ino. Compilare e caricare con ESP32 da solo via USB.

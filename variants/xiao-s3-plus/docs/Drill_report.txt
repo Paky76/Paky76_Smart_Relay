@@ -1,0 +1,26 @@
+Drill report for Paky76_Smart_Relay.kicad_pcb
+Created on 2026-12-31T12:46:21
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'Paky76_Smart_Relay-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.400mm  0.0157"  (3 holes))
+    T2  0.800mm  0.0315"  (32 holes))
+    T3  1.000mm  0.0394"  (22 holes))
+    T4  1.300mm  0.0512"  (2 holes))
+
+    Total plated holes count 59
+
+
+Drill file 'Paky76_Smart_Relay-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  3.200mm  0.1260"  (4 holes))
+
+    Total unplated holes count 4

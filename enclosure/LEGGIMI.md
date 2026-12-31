@@ -1,5 +1,5 @@
 # PAKY76 Smart Relay – contenitore modulare Rev 1.2
-Modello per la scheda carrier KiCad Rev 1.1 + relè esterni CW-022 5 V.
+Modello per la scheda carrier KiCad Rev 1.1 + relè esterni CW-022 5 V. La [variante XIAO Rev 1.3](../variants/xiao-s3-plus/) mantiene contorno, fori, J1 e J4; riuso nominale degli STL, da verificare fisicamente con USB, antenna U.FL e socket montati. Nessun STL nuovo necessario per la sola geometria della carrier.
 
 **SOLO BASSISSIMA TENSIONE (SELV).** L'involucro stampato non è certificato
 per tensioni di rete. Non installare il modulo né i suoi contatti a 230 V.
