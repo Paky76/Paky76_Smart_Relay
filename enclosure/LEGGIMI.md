@@ -5,6 +5,18 @@ Modello per la scheda carrier KiCad Rev 1.1 + relè esterni CW-022 5 V. La [vari
 per tensioni di rete. Non installare il modulo né i suoi contatti a 230 V.
 L'alimentatore utilizzato resta esterno e certificato.
 
+## Anteprime aggiornate per XIAO Rev 1.3
+
+![Contenitore assemblato](docs/XIAO_Rev1.3_Contenitore.jpg)
+
+![Vista interna XIAO Rev 1.3](docs/XIAO_Rev1.3_Interno.jpg)
+
+Le viste sono state renderizzate dagli STL invariati Rev 1.2 con
+[source/render_xiao_rev13.py](source/render_xiao_rev13.py), utilizzando
+volumi illustrativi del XIAO Plus e CW-022. Non costituiscono una verifica di
+assemblaggio. Le immagini Anteprima_assemblata e Anteprima_interna originali
+sono storiche, riferite alla presentazione Rev 1.2/C3.
+
 ## 1. Geometria e scelta progettuale
 La centralina è composta da due comparti separati e due coperchi ventilati.
 I due corpi vengono uniti meccanicamente con due piastrine inferiori
