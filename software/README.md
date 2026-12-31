@@ -99,7 +99,7 @@ Per altri nodi aggiornare i nomi e le ACL; non riusare i client ID.
 
 ## C. Firmware
 1. Arduino IDE: installare il core esp32 di Espressif e la libreria PubSubClient.
-2. Selezionare XIAO_ESP32S3 (o la voce XIAO ESP32S3 del core installato) per XIAO ESP32-S3 Plus Rev 1.3; selezionare ESP32C3 Dev Module per SuperMini Rev 1.1/1.2. Il firmware sceglie i GPIO tramite il target del core. Non usare il profilo S3 con altri pinout.
+2. Selezionare XIAO_ESP32S3_PLUS per XIAO ESP32-S3 Plus Rev 1.3; selezionare ESP32C3 Dev Module per SuperMini Rev 1.1/1.2. Il firmware sceglie i GPIO tramite il target del core. Non usare il profilo S3 con altri pinout.
 3. Copiare firmware/Paky76SmartRelay/config.example.h in config.h nella stessa cartella.
 4. Impostare Wi-Fi, host LAN e password paky_device, mantenere NODE_ID relay01.
 5. Aprire Paky76SmartRelay.ino. Compilare e caricare con ESP32 da solo via USB.

@@ -50,7 +50,7 @@ Usare solo contatti e carichi dimostrativi 5 V. Consultare anche il
 prove, **non** per il pinout J2/J3.
 
 ## Firmware
-Nel core Arduino ESP32 selezionare XIAO_ESP32S3, copiare config.example.h
+Nel core Arduino ESP32 selezionare XIAO_ESP32S3_PLUS, copiare config.example.h
 in config.h e configurare Wi-Fi/MQTT. Lo sketch comune
 [firmware](../../software/firmware/Paky76SmartRelay/) seleziona i GPIO
 1,2,4,5 su target ESP32-S3; sul target ESP32-C3 conserva 3,4,5,7.

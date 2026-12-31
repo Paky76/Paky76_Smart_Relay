@@ -9,6 +9,14 @@ Centralina IoT a quattro canali per JARVIS / HOLO LAB, controllo locale Wi-Fi e 
 
 > **Prototipo esclusivamente a 5 V DC / SELV. Non collegare alla rete 230 V.** Non è un dispositivo certificato. Verificare meccanica, firmware e funzionamento su hardware reale prima dell'utilizzo.
 
+## Kit di sviluppo completo
+
+[**Apri il kit di sviluppo**](development/README.md) — inventario acquisti (32 voci), cablaggio, montaggio, strumenti, configurazione Arduino, checklist di collaudo, fonti e script.
+
+- [Distinta materiali con quantità](development/MATERIALI.md) · [CSV per Excel](development/Materiali_Rev1.3.csv)
+- [Cablaggio](development/CABLAGGIO.md) · [Assemblaggio](development/ASSEMBLAGGIO.md) · [Collaudo](development/COLLAUDO.md)
+- [Ambiente software](development/SOFTWARE.md) · [Verifiche](development/VALIDAZIONE.md)
+
 ## File della versione attuale (XIAO ESP32-S3 Plus)
 
 | Risorsa | Collegamento |

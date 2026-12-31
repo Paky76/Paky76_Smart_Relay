@@ -1,0 +1,33 @@
+Categoria;Riferimento;Quantita;Elemento;Specifiche;Stato
+Moduli;U1;1;Seeed XIAO ESP32-S3 Plus;21 x 17.8 mm nominali;Gia disponibile secondo utente
+Moduli;ANT1;1;Antenna Wi-Fi compatibile con XIAO;2.4 GHz U.FL/compatibile come da modulo;Verificare dotazione
+Moduli;MOD1;1;Modulo rele 4 canali CW-022 assemblato;SRD-05VDC-SL-C bobine 5 V ingressi active LOW;Verificare esemplare
+Alimentazione;PSU1;1;Alimentatore esterno;5 V DC 2 A isolato certificato limitato in corrente;Da verificare
+PCB;PCB1;1;Carrier XIAO Rev 1.3 nuda;66.04 x 50.80 mm FR4 2 layer 1.6 mm;Gerber Rev 1.3
+PCB;J1;1;Morsetto 2 poli;Passo 5.08 mm footprint MKDS 1.5/2;Candidato da verificare
+PCB;F1;1;PTC ripristinabile;Littelfuse 1812L110/16DR 1.1 A 16 V SMD 1812;Candidato da verificare
+PCB;C1;1;Condensatore elettrolitico;470 uF >=10 V diametro 8 mm passo 2.50 mm;Verificare polarita
+PCB;C2;1;Condensatore ceramico;100 nF 50 V passo 2.50 mm;THT
+PCB;JP1;1;Header maschio 1x2;Passo 2.54 mm;THT
+PCB;JP1 shunt;1;Jumper removibile;Passo 2.54 mm;Da acquistare se non incluso
+PCB;J2 J3;2;Socket femmina 1x7;Passo 2.54 mm interasse file 15.24 mm;Verificare fit
+Modulo;U1 headers;2;Header maschio 1x7;Passo 2.54 mm;Se XIAO non ha header
+PCB;J4;1;Header maschio 1x6;Passo 2.54 mm;THT
+PCB;R1 R2 R3 R4;4;Resistore 1 kohm;1/4 W 1% DIN0207 passo 7.62 mm;THT
+PCB;R5 R6 R7 R8;4;Resistore 10 kohm;1/4 W 1% DIN0207 passo 7.62 mm;THT
+PCB;Q1 Q2 Q3 Q4;4;Transistor NPN 2N3904;onsemi pin E-B-C TO-92 gambe formate passo 2.54 mm;Verificare pinout effettivo
+Cablaggio;W1;1;Cavo 6 poli;Connettori femmina compatibili con J4 e CW-022;Verificare numerazione 1:1
+Cablaggio;W2;1;Cavo alimentazione DC;2 conduttori con polarita identificata e connettori compatibili;Dimensionare per corrente 2 A
+Cablaggio;USB1;1;Cavo USB-C dati;Per programmazione XIAO isolato dal 5 V esterno;Verificare funzionamento
+Meccanica;CASE;1;Set STL case modulare;PETG basi coperchi due ponti;Stampare dime prima
+Meccanica;H1-H4;4;Bulloni M3 nylon 12 mm;Con dadi e rondelle isolanti;Verificare altezza
+Meccanica;RELAY-M3;4;Distanziali nylon M3 6 mm;Con 8 viti M3 e rondelle;Verificare interassi CW-022
+Meccanica;LID;8;Viti plastica M3 8 mm;Verificare foro pilota;Montaggio
+Meccanica;BRIDGE;4;Bulloni M3 10 mm;Con dadi e rondelle;Per ponti di unione
+Meccanica;FEET;8;Piedini gomma;Altezza almeno 5 mm con ponti;Opzionali se non uniti
+Meccanica;STRAIN;2;Fermacavo isolante;Compatibile con cavi e aperture;Da adattare
+Test;T1;1;Multimetro;Continuita tensione DC corrente DC;Necessario
+Test;T2;1;Alimentatore da banco regolabile;5 V DC con corrente limitata;Per primo collaudo
+Test;T3;4;LED con resistore;1 kohm per LED di prova a 5 V;Carichi dimostrativi
+Strumenti;S1;1;Saldatore a temperatura regolata;Stagno flussante supporto e aspirazione;Assemblaggio manuale
+Strumenti;S2;1;Calibro;Misura modulo e passo/interassi;Verifica dimensionale
